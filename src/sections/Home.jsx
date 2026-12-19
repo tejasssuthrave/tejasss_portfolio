@@ -142,21 +142,21 @@ const Home = React.forwardRef((props, ref) => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.5, duration: 0.6 }}
             >
-            <strong>Connecting Enterprise Technology with Intelligent Solutions.</strong>
-  <br />
+          <strong>Connecting Enterprise Technology with Intelligent Solutions.</strong>
+<br />
 
-  <strong>SAP S/4HANA Transportation Management (TM)</strong> &{" "}
-  <strong>SAP Business Network for Logistics (BN4L) Trainee at Accenture</strong>,
-  with an ECE background and a growing technology stack spanning{" "}
-  <strong>SAP TM, SAP SD, SAP MM, AWS Cloud, Linux, Python, AI/ML,</strong>{" "}
-  and <strong>automation.</strong>
+A technology-focused <strong>Automation Engineer</strong> with growing expertise in{" "}
+<strong>SAP S/4HANA Transportation Management (TM)</strong> and{" "}
+<strong>SAP Business Network for Logistics (BN4L)</strong>, alongside a technology stack spanning{" "}
+<strong>SAP TM, SAP SD, SAP MM, AWS Cloud, Linux, Python, AI/ML,</strong>{" "}
+and <strong>intelligent automation.</strong>
 
-  <br />
+<br />
 
-  I focus on understanding{" "}
-  <strong>enterprise systems, supply chain and logistics processes,</strong>{" "}
-  and how cloud and intelligent technologies can be leveraged to build{" "}
-  <strong>scalable, efficient, and data-driven business solutions.</strong>
+I focus on understanding{" "}
+<strong>enterprise systems, supply chain and logistics processes,</strong>{" "}
+and leveraging cloud, automation, and intelligent technologies to build{" "}
+<strong>scalable, efficient, and data-driven business solutions.</strong>
             </motion.p>
 
             {/* CTAs */}
